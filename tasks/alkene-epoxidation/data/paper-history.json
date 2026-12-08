@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T03:39:56.932357+08:00",
+  "updated_at": "2026-12-08T21:30:14.910256+08:00",
   "papers": [
     {
       "key": "doi:10.48550/arxiv.2608.14351",
@@ -210,6 +210,11 @@
       "key": "doi:10.1002/ange.anie-26-24213",
       "sent_on": "2026-12-02T03:39:56.932357+08:00",
       "title": "Lattice OH Spillover Enables Spatially‐Decoupled Propylene Oxide Electrosynthesis"
+    },
+    {
+      "key": "doi:10.1021/jacs.6c20375",
+      "sent_on": "2026-12-08T21:30:14.910256+08:00",
+      "title": "Coupling Oxygen Reduction to Alkene Epoxidation with a Manganese Salophen Catalyst"
     }
   ]
 }
