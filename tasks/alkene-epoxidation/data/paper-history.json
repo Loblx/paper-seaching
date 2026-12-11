@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:30:14.910256+08:00",
+  "updated_at": "2026-12-12T02:27:45.462665+08:00",
   "papers": [
     {
       "key": "doi:10.48550/arxiv.2608.14351",
@@ -215,6 +215,11 @@
       "key": "doi:10.1021/jacs.6c20375",
       "sent_on": "2026-12-08T21:30:14.910256+08:00",
       "title": "Coupling Oxygen Reduction to Alkene Epoxidation with a Manganese Salophen Catalyst"
+    },
+    {
+      "key": "doi:10.26434/chemrxiv.15005789/v2",
+      "sent_on": "2026-12-12T02:27:45.462665+08:00",
+      "title": "Accelerating Electrocatalytic Alkene Epoxidation via Programmable Control of Surface Oxygen"
     }
   ]
 }
