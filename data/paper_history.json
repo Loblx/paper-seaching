@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:53:47.252442",
+  "updated_at": "2026-12-11T09:20:50.052042",
   "papers": [
     {
       "key": "doi:10.3390/plants15111741",
@@ -1220,6 +1220,26 @@
       "key": "doi:10.1186/s12934-026-03150-3",
       "sent_on": "2026-12-10",
       "title": "PolyFab: an efficient in vitro pathway assembly tool for natural product synthesis in Saccharomyces cerevisiae"
+    },
+    {
+      "key": "doi:10.5281/zenodo.24961846",
+      "sent_on": "2026-12-11",
+      "title": "Engineered P450 Enzyme Improves Stereoselectivity in Radical Hydration"
+    },
+    {
+      "key": "doi:10.1016/j.plaphy.2026.112058",
+      "sent_on": "2026-12-11",
+      "title": "Regulatory and Functional Divergence of OSC and CYP716A Paralogs Contributes to Ursane-biased Triterpenoid Accumulation in Ilex asprella"
+    },
+    {
+      "key": "doi:10.48550/arxiv.2612.13505",
+      "sent_on": "2026-12-11",
+      "title": "Open-ended and auditable chemical discovery with AI agents"
+    },
+    {
+      "key": "doi:10.1021/acs.jnatprod.6c00850",
+      "sent_on": "2026-12-11",
+      "title": "Subtortins A−C, Pyran-3-one-Containing Malabaricanes Isolated from Cortinarius subtortus"
     }
   ]
 }
