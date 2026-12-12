@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:20:50.052042",
+  "updated_at": "2026-12-12T09:55:59.453935",
   "papers": [
     {
       "key": "doi:10.3390/plants15111741",
@@ -1240,6 +1240,21 @@
       "key": "doi:10.1021/acs.jnatprod.6c00850",
       "sent_on": "2026-12-11",
       "title": "Subtortins A−C, Pyran-3-one-Containing Malabaricanes Isolated from Cortinarius subtortus"
+    },
+    {
+      "key": "doi:10.5511/plantbiotechnology.26.0916a",
+      "sent_on": "2026-12-12",
+      "title": "Decoding the genomic organization and regulatory networks of benzylisoquinoline alkaloid biosynthesis in Eschscholzia californica and future perspectives in metabolic engineering"
+    },
+    {
+      "key": "doi:10.17508/cjfst.2026.18.2.07",
+      "sent_on": "2026-12-12",
+      "title": "The biosynthetic pathway and gene cluster of erinacine A in Hericium erinaceus"
+    },
+    {
+      "key": "doi:10.14719/pst.17466",
+      "sent_on": "2026-12-12",
+      "title": "Conventional, molecular and genomic approaches for the genetic improvement of ashwagandha (Withania somnifera (L.) Dunal)"
     }
   ]
 }
