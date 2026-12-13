@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:27:45.462665+08:00",
+  "updated_at": "2026-12-14T00:19:35.026349+08:00",
   "papers": [
     {
       "key": "doi:10.48550/arxiv.2608.14351",
@@ -220,6 +220,11 @@
       "key": "doi:10.26434/chemrxiv.15005789/v2",
       "sent_on": "2026-12-12T02:27:45.462665+08:00",
       "title": "Accelerating Electrocatalytic Alkene Epoxidation via Programmable Control of Surface Oxygen"
+    },
+    {
+      "key": "doi:10.1073/pnas.2537686123",
+      "sent_on": "2026-12-14T00:19:35.026349+08:00",
+      "title": "Spin-state engineering of cobalt(IV)-oxo enables direct oxygen atom transfer for high-efficiency olefin epoxidation"
     }
   ]
 }
