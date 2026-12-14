@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:40:31.479278",
+  "updated_at": "2026-12-14T08:10:37.543177",
   "papers": [
     {
       "key": "doi:10.3390/plants15111741",
@@ -1255,6 +1255,16 @@
       "key": "doi:10.14719/pst.17466",
       "sent_on": "2026-12-12",
       "title": "Conventional, molecular and genomic approaches for the genetic improvement of ashwagandha (Withania somnifera (L.) Dunal)"
+    },
+    {
+      "key": "doi:10.1021/jacs.6c16710",
+      "sent_on": "2026-12-14",
+      "title": "Enzymatic Late-Stage Functionalization of the Natural Product Antibiotic Fidaxomicin and Its Shunt Metabolites"
+    },
+    {
+      "key": "doi:10.1038/s41467-026-80813-0",
+      "sent_on": "2026-12-14",
+      "title": "The vetiver genome reveals the biosynthesis of its signature fragrance"
     }
   ]
 }
