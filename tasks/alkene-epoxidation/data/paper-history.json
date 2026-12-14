@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:19:35.026349+08:00",
+  "updated_at": "2026-12-15T01:46:43.167365+08:00",
   "papers": [
     {
       "key": "doi:10.48550/arxiv.2608.14351",
@@ -225,6 +225,11 @@
       "key": "doi:10.1073/pnas.2537686123",
       "sent_on": "2026-12-14T00:19:35.026349+08:00",
       "title": "Spin-state engineering of cobalt(IV)-oxo enables direct oxygen atom transfer for high-efficiency olefin epoxidation"
+    },
+    {
+      "key": "doi:10.1002/ece2.70202",
+      "sent_on": "2026-12-15T01:46:43.167365+08:00",
+      "title": "Reversible Cation Effects for Photoelectrocatalytic Oxygen Atom Transfer Reactions on Semiconductor Photoanodes"
     }
   ]
 }
