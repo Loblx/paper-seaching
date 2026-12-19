@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:17:30.794010",
+  "updated_at": "2026-12-19T21:35:08.083201",
   "papers": [
     {
       "key": "doi:10.3390/plants15111741",
@@ -1290,6 +1290,11 @@
       "key": "doi:10.1038/s41467-026-81137-9",
       "sent_on": "2026-12-18",
       "title": "Switching P450 C–C cleavage modes enables a simplified pathway for steroid hormone biosynthesis"
+    },
+    {
+      "key": "doi:10.1021/acs.accounts.6c00832",
+      "sent_on": "2026-12-19",
+      "title": "Remake a Key or Rekey a Lock? Engineering of Substrate–Enzyme Anchoring for P450 Reaction Space Expansion"
     }
   ]
 }
