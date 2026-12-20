@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:35:08.083201",
+  "updated_at": "2026-12-20T21:51:04.959903",
   "papers": [
     {
       "key": "doi:10.3390/plants15111741",
@@ -1295,6 +1295,16 @@
       "key": "doi:10.1021/acs.accounts.6c00832",
       "sent_on": "2026-12-19",
       "title": "Remake a Key or Rekey a Lock? Engineering of Substrate–Enzyme Anchoring for P450 Reaction Space Expansion"
+    },
+    {
+      "key": "doi:10.3389/fphar.2026.1953371",
+      "sent_on": "2026-12-20",
+      "title": "The role of pharmacokinetics, pharmacodynamics and cytochrome P450 enzymes in ethnopharmacology and the implication on safety and efficacy"
+    },
+    {
+      "key": "doi:10.26434/chemrxiv.15014361/v1",
+      "sent_on": "2026-12-20",
+      "title": "Ten Principles for Rigorous Progress in Quantum Computing for Chemistry"
     }
   ]
 }
