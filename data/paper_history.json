@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:10:13.230717",
+  "updated_at": "2026-12-25T23:08:09.980464",
   "papers": [
     {
       "key": "doi:10.3390/plants15111741",
@@ -1330,6 +1330,11 @@
       "key": "id:https://openalex.org/W7254022803",
       "sent_on": "2026-12-23",
       "title": "Exploring and Engineering Novel Microbial Enzymes for Biosynthetic Applications"
+    },
+    {
+      "key": "doi:10.3390/fermentation12120546",
+      "sent_on": "2026-12-25",
+      "title": "Engineering Complex Phenylethanoid Glycosides: From Biosynthetic Logic to Programmable Microbial Cell Factories"
     }
   ]
 }
