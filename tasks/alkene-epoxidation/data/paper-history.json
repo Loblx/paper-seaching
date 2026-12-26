@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:40:40.007569+08:00",
+  "updated_at": "2026-12-26T16:52:13.480770+08:00",
   "papers": [
     {
       "key": "doi:10.48550/arxiv.2608.14351",
@@ -235,6 +235,16 @@
       "key": "doi:10.1016/j.apcata.2025.120468",
       "sent_on": "2026-12-17T16:40:40.007569+08:00",
       "title": "Aerobic epoxidation of cyclooctene catalyzed by oxygen deficient Sr6Co5O15-δ nanoparticles"
+    },
+    {
+      "key": "doi:10.1002/anie.1084354",
+      "sent_on": "2026-12-26T16:52:13.480770+08:00",
+      "title": "Tailoring Interfacial Water Structures via Ni‐Incorporated Co 3 O 4 to Promote Chlorine‐Mediated Ethylene Epoxidation"
+    },
+    {
+      "key": "doi:10.1002/ange.1084354",
+      "sent_on": "2026-12-26T16:52:13.480770+08:00",
+      "title": "Tailoring Interfacial Water Structures via Ni‐Incorporated Co 3 O 4 to Promote Chlorine‐Mediated Ethylene Epoxidation"
     }
   ]
 }
