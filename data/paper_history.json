@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:34:34.153323",
+  "updated_at": "2026-12-29T02:02:16.862639",
   "papers": [
     {
       "key": "doi:10.3390/plants15111741",
@@ -1345,6 +1345,11 @@
       "key": "doi:10.1002/pdi3.70090",
       "sent_on": "2026-12-26",
       "title": "Construction of Fibrosis Risk Signature in Hypertrophic Cardiomyopathy Based on Integrated Weighted Gene Co‐Expression Network Analysis, Machine Learning Analysis, and In Vivo Validation"
+    },
+    {
+      "key": "doi:10.2147/dddt.s634893",
+      "sent_on": "2026-12-29",
+      "title": "Synthetic Flavonoid Constructs as Emerging Antiviral and Antimicrobial Agents: Synthetic Strategies, Structure-Activity Relationships, and Therapeutic Properties"
     }
   ]
 }
