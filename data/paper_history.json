@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:02:16.862639",
+  "updated_at": "2026-12-29T23:51:46.647893",
   "papers": [
     {
       "key": "doi:10.3390/plants15111741",
@@ -1350,6 +1350,11 @@
       "key": "doi:10.2147/dddt.s634893",
       "sent_on": "2026-12-29",
       "title": "Synthetic Flavonoid Constructs as Emerging Antiviral and Antimicrobial Agents: Synthetic Strategies, Structure-Activity Relationships, and Therapeutic Properties"
+    },
+    {
+      "key": "doi:10.1002/jlcr.70047",
+      "sent_on": "2026-12-29",
+      "title": "Radiosynthesis and Biodistribution Studies of Fluorine‐18 Labelled C 8 ‐6‐N; a Potential Neuroprotective Therapeutic for α‐Synuclein in Parkinson's Disease"
     }
   ]
 }
