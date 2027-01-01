@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:49:09.230842",
+  "updated_at": "2027-01-01T23:57:51.744476",
   "papers": [
     {
       "key": "doi:10.3390/plants15111741",
@@ -1360,6 +1360,21 @@
       "key": "doi:10.1016/j.alcohol.2026.107518",
       "sent_on": "2026-12-31",
       "title": "Hepatocyte extracellular vesicle delivery of CYP2E1 to the airway epithelia leads to alcohol-mediated cilia slowing"
+    },
+    {
+      "key": "doi:10.64898/2026.12.26.776874",
+      "sent_on": "2027-01-01",
+      "title": "Pathway reconstitution in Salvia officinalis and Nicotiana benthamiana shows host-dependent partitioning of abietane diterpenes"
+    },
+    {
+      "key": "doi:10.53964/id.2026019",
+      "sent_on": "2027-01-01",
+      "title": "Antioxidant Nanozymes in Liver Diseases: Mechanistic Basis, Material Design, Therapeutic Applications, Translational Challenges, and Future Perspectives"
+    },
+    {
+      "key": "doi:10.65999/mycotruffle.2026.43",
+      "sent_on": "2027-01-01",
+      "title": "Mycoremediation of Environmental Contaminants: Mechanisms, Applications, and Scale-Up Challenges"
     }
   ]
 }
